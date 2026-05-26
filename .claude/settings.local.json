@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find:*)",
+      "Bash(grep:*)",
+      "Bash(npm ls:*)",
+      "Bash(npm audit:*)",
+      "Bash(npx prisma validate:*)",
+      "Bash(npx vitest run:*)",
+      "Bash(docker:*)",
+      "Bash(curl:*)",
+      "Bash(printf '{\"\"\"\"email\"\"\"\":\"\"\"\"admin00123456@mail.com\"\"\"\",\"\"\"\"password\"\"\"\":\"\"\"\"NexClawAdmin123!\"\"\"\"}')",
+      "Bash(npx tsx -e \":*)",
+      "Bash(npx tsx:*)",
+      "Bash(python -c \"import sys,json; data=json.load\\(sys.stdin\\); print\\(data[''''tunnels''''][0][''''public_url'''']\\)\")",
+      "Bash(npm run:*)",
+      "Bash(wmic process:*)",
+      "Read(//d/Software Development/open-claw-II/openclaw-admin-system/$HOME/AppData/Local/ngrok/**)",
+      "Read(//d/Software Development/open-claw-II/openclaw-admin-system/$HOME/.ngrok2/**)",
+      "Bash(npx turbo:*)",
+      "Bash(node -e \":*)",
+      "Bash(node --import tsx/esm test-integrations.ts)",
+      "Bash(find 'd:\\\\Software Development\\\\open-claw-II\\\\openclaw-admin-system' -type f \\\\\\(-name *.ts -o -name *.js -o -name *.tsx -o -name *.jsx \\\\\\))",
+      "Bash(npx jest:*)",
+      "Bash(npx dotenv:*)",
+      "Bash(find 'd:\\\\Software Development\\\\open-claw-II\\\\openclaw-admin-system' -type f \\\\\\(-name *example* -o -name *sample* \\\\\\))",
+      "Bash(find 'd:\\\\Software Development\\\\open-claw-II\\\\openclaw-admin-system/apps/api/src' -type f \\\\\\(-name *.env* -o -name *config* \\\\\\))",
+      "Bash(find 'd:\\\\Software Development\\\\open-claw-II\\\\openclaw-admin-system' -maxdepth 3 -type f \\\\\\(-name .env* -o -name *.env \\\\\\))",
+      "Read(//d/Software Development/open-claw-II/openclaw-admin-system/**)"
+    ]
+  }
+}
